@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novosco | Clash of Clans Recruitment</title>
+    <style>
+        /* Base Styles & Clash Theme */
+        :root {
+            --primary-red: #d32f2f;
+            --clash-gold: #ffcc00;
+            --dark-bg: #121212;
+            --card-bg: #1e1e1e;
+            --text-light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://linkpicture.com/q/coc-bg.jpg') center/cover;
+            background-color: #222; /* Fallback */
+            border-bottom: 5px solid var(--clash-gold);
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            color: var(--clash-gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            color: #fff;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Sections / Cards */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 5px solid var(--primary-red);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .card h2 {
+            color: var(--clash-gold);
+            margin-top: 0;
+            text-transform: uppercase;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        /* Lists for Requirements */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: #2a2a2a;
+            margin: 8px 0;
+            padding: 12px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        ul li::before {
+            content: '⚔️';
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        /* Call to Action Buttons */
+        .btn-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--clash-gold);
+            color: #000;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: background 0.3s ease;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            background-color: #e6b800;
+        }
+
+        .btn-discord {
+            background-color: #5865F2;
+            color: white;
+        }
+
+        .btn-discord:hover {
+            background-color: #4752C4;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #0a0a0a;
+            color: #777;
+            border-top: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Novosco</h1>
+        <p>Join the ranks. Dominate the wars. Build the legacy.</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2>About Our Clan</h2>
+            <p>Welcome to <strong>Novosco</strong>! We are an active, competitive, and friendly Clash of Clans clan. Whether we are maxing out Clan Games, organizing Clan War Leagues, or farming resources, we do it together as a team. If you are looking for a clan that donates fast, strategizes well, and loves to win, you've found your new home.</p>
+        </div>
+
+        <div class="card">
+            <h2>Clan Requirements</h2>
+            <p>We are currently looking for dedicated players who meet the following criteria:</p>
+            <ul>
+                <li><strong>Town Hall Level:</strong> TH10+ (No heavily rushed bases)</li>
+                <li><strong>Activity:</strong> Daily active players preferred</li>
+                <li><strong>Clan Wars:</strong> Use both attacks if opted in</li>
+                <li><strong>Clan Games:</strong> Minimum 2,000 points per player</li>
+                <li><strong>Donations:</strong> Donate what is requested; keep a healthy ratio</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>How to Join</h2>
+            <p>Ready to join Novosco? You can apply directly in-game using our clan tag, or join our Discord server to chat with the leaders before applying.</p>
+            
+            <div class="btn-container">
+                <a href="https://link.clashofclans.com/en?action=OpenClanProfile&tag=YOURCLANTAG" class="btn" target="_blank">Open in Game</a>
+                
+                <a href="https://discord.gg/yourinvitecode" class="btn btn-discord" target="_blank">Join our Discord</a>
+            </div>
+            <p style="text-align: center; margin-top: 15px;"><em>In-game Clan Tag: <strong>#YOURCLANTAG</strong></em></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Novosco Clan. Clash On!</p>
+    </footer>
+
+</body>
+</html>
